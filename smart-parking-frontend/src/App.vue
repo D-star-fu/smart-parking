@@ -7,6 +7,8 @@ const route = useRoute()
 const activeMenu = computed(() => {
   if (route.path.startsWith('/parking-space')) return '/parking-space'
   if (route.path.startsWith('/parking-record')) return '/parking-record'
+  if (route.path.startsWith('/export')) return '/export'
+  if (route.path.startsWith('/finance')) return '/finance'
   return '/dashboard'
 })
 </script>
@@ -27,16 +29,17 @@ const activeMenu = computed(() => {
         text-color="#cbd5e1"
         active-text-color="#ffffff"
       >
-        <el-menu-item index="/dashboard">Dashboard 首页</el-menu-item>
+        <el-menu-item index="/dashboard">系统首页</el-menu-item>
         <el-menu-item index="/parking-space">车位管理</el-menu-item>
         <el-menu-item index="/parking-record">停车记录</el-menu-item>
+        <el-menu-item index="/export">导出表格</el-menu-item>
+        <el-menu-item index="/finance">财务报表</el-menu-item>
       </el-menu>
     </el-aside>
 
     <el-container>
       <el-header class="app-header">
-        <div class="header-left">智慧停车管理平台前端演示版</div>
-        <div class="header-right">前端: 5173 ｜ 后端: 8080</div>
+        <div class="header-left">智慧停车管理平台</div>
       </el-header>
 
       <el-main class="app-main">
@@ -84,7 +87,7 @@ const activeMenu = computed(() => {
   border-bottom: 1px solid #e5e7eb;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   padding: 0 24px;
 }
 
@@ -92,11 +95,6 @@ const activeMenu = computed(() => {
   font-size: 18px;
   font-weight: 600;
   color: #111827;
-}
-
-.header-right {
-  font-size: 13px;
-  color: #6b7280;
 }
 
 .app-main {

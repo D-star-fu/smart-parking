@@ -238,8 +238,8 @@ onBeforeUnmount(() => {
   <div class="dashboard-page" v-loading="loading">
     <div class="page-header">
       <div>
-        <div class="page-title">Dashboard 首页</div>
-        <div class="page-desc">展示平台全局态势、车位资源状态与停车业务数据</div>
+        <div class="page-title">系统首页</div>
+        <div class="page-desc">车位状态、停车记录及统计信息</div>
       </div>
 
       <div class="page-actions">
@@ -252,7 +252,7 @@ onBeforeUnmount(() => {
         <div>
           <div class="hero-title">智慧停车管理平台总览</div>
           <div class="hero-desc">
-            以车位资源管理为基础，串联车辆入场、停车记录与离场释放的完整业务闭环
+            车位管理、车辆入场、离场处理与统计展示
           </div>
         </div>
 

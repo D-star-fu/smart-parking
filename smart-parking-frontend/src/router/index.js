@@ -25,6 +25,16 @@ const router = createRouter({
       name: 'parking-record',
       component: ParkingRecordView,
     },
+    {
+      path: '/export',
+      name: 'Export',
+      component: () => import('../views/ExportView.vue')
+    },
+    {
+      path: '/finance',
+      name: 'Finance',
+      component: () => import('../views/FinanceView.vue')
+    }
   ],
 })
 

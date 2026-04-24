@@ -8,6 +8,11 @@ const request = axios.create({
 
 request.interceptors.response.use(
   (response) => {
+    // 新增：如果是 blob 文件流，直接放行返回
+    if (response.config.responseType === 'blob') {
+      return response
+    }
+
     const res = response.data
 
     if (res.code !== 200) {
